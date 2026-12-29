@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mswak7257.github.io/madar-game/sitemap.xml
